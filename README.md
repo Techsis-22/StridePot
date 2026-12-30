@@ -4,7 +4,7 @@ A demo banking and fitness app for your phone: reach your daily goal, and your o
 
 ![Three StridePot screens: the welcome screen, today's steps on a running track, and the goal reached screen](cover.jpg)
 
-**[Try the live app](https://stridepot-demo.netlify.app)**
+**[Try the live app](https://techsis-22.github.io/StridePot/)**
 
 ## What you can do
 
