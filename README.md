@@ -15,7 +15,7 @@ A demo banking and fitness app for your phone: reach your daily goal, and your o
 
 ## How it is made
 
-- **Plain HTML, CSS and JavaScript.** No framework and nothing to install. I set the direction and built it with AI tools.
+- **Plain HTML, CSS and JavaScript.** No framework and nothing to install.
 - **The money rules are kept apart from the screens.** That way they can be tested on their own. A goal pays once a day, and never more than the balance.
 - **The money always adds up.** The tests check that saving and taking out only move money, and never create or lose any.
 - **Checked in a phone-sized browser.** 97 checks cover wrong amounts, double taps, small screens and readable text.
