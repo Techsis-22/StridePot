@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>StridePot screens</title>
+<link rel="stylesheet" href="styles.css">
+<style>body{background:#EDE6EA!important;padding:60px;width:2430px}.board{display:grid;grid-template-columns:repeat(5,390px);gap:70px 80px}.board>section>h2{margin:0 0 14px;font-size:1.25rem}
+.board .phone{width:390px;min-height:844px;margin:0}.board .tabs{position:static}.board *{animation:none!important}</style></head>
+<body><div class="board" id="b"></div>
+<script src="state.js"></script><script src="screens.js"></script>
+<script>
+/* All the main screens side by side, drawn by the same code as the app. This is what goes into Figma. */
+const C = Core, S = Screens, s = C.sample(), done = C.sample(), w = C.sample();
+C.startWorkout(w, 'walk'); w.workout.minutes = 12;
+C.startWorkout(done, 'walk'); done.workout.minutes = 16; const reached = C.finishWorkout(done).saved;
+[['1 Welcome','welcome',s],['2 Today','today',s],['3 Money','money',s],['4 Send money','send',s,{send:{who:'p1',amount:'5,000'}}],['4b Check details','confirm',s,{pay:{person:s.people[0],amount:5000}}],
+ ['5 Move','move',s],['6 Workout','workout',w],['7 Pots','pots',s],['8 Your goal','rule',s],['9 Goal reached','reached',done,{reached}]]
+.forEach(([n,k,st,ui]) => { const f = document.createElement('section'); f.innerHTML = `<h2>${n}</h2><div class="phone" data-name="${n}">${S[k](st, ui || {})}</div>`; document.getElementById('b').append(f); });
+</script></body></html>
